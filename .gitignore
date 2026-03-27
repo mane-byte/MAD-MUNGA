@@ -1,0 +1,13 @@
+# Dependency folders (very large, can be reinstalled)
+node_modules/
+
+#Local environment variables (private API keys/passwords)
+.env
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+#Build folders
+dist/
+build/
