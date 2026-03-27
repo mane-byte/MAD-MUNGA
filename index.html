@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <div class="dashboard-container">
+        <nav class="sidebar">
+            <div class="logo">
+                <h2>BizPortal</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#" class="active">Dashboard</a></li>
+                <li><a href="#">Project Files</a></li>
+                <li><a href="#">Tasks & Milestones</a></li>
+                <li><a href="#">Invoices</a></li>
+                <li><a href="#">Settings</a></li>
+            </ul>
+            <div class="user-profile">
+                <p>Welcome, <strong>Alex</strong></p>
+                <button class="btn-logout">Logout</button>
+            </div>
+        </nav>
+
+        <main class="main-content">
+            <header class="top-header">
+                <h1 id="welcome-msg">Good Morning, My Lovely Friend </h1>
+                <p>Here is the status of your current project.</p>
+            </header>
+
+            <section class="stats-grid">
+                <div class="card">
+                    <h3>Project Phase</h3>
+                    <p class="stat-value">Development</p>
+                </div>
+                <div class="card">
+                    <h3>Pending Tasks</h3>
+                    <p class="stat-value">4</p>
+                </div>
+                <div class="card">
+                    <h3>Next Deadline</h3>
+                    <p class="stat-value">March 25</p>
+                </div>
+            </section>
+
+            <section class="progress-section card">
+                <h3>Overall Completion</h3>
+                <div class="progress-bar-container">
+                    <div id="progress-fill" class="progress-fill"></div>
+                </div>
+                <p id="status-text">70% Complete</p>
+            </section>
+
+            <section class="activity-section card">
+                <h3>Recent Updates</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Update</th>
+                            <th>Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Homepage UI Design</td>
+                            <td>Mar 15, 2026</td>
+                            <td><span class="tag completed">Done</span></td>
+                        </tr>
+                        <tr>
+                            <td>Database Integration</td>
+                            <td>Mar 17, 2026</td>
+                            <td><span class="tag pending">In Progress</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

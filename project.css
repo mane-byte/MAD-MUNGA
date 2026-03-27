@@ -1,0 +1,55 @@
+.project-files {
+    background-color: bisque;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.section-header {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     margin-bottom: 20px;
+}
+.upload-btn {
+    background-color: yellow;
+    color: black;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+
+}
+.files-table {
+    width: 100%;
+    border-collapse:collapse;
+    text-align: left;
+
+}
+.files-table th {
+    background-color: rgb(22, 6, 247);
+    padding: 12px;
+    border-bottom: 5px solid #ddd;
+    color: white;
+    font-weight: bold;
+    font-style: italic;
+
+}
+.files-table td{
+    background-color: rgb(4, 247, 206);
+    padding: 12px;
+    border-bottom:5px solid white;
+    color: black;
+}
+.files-table tr:hover {
+    background-color: blue;
+    }
+.view-link {
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    background-color: rgb(253, 11, 201);
+    padding: 6px 10px;
+    border-radius: 4px;
+}
